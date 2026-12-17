@@ -7,14 +7,6 @@ logger:
   logs:
     component: ERROR
 
-api:
-
-ota:
-  - platform: esphome
-
-mdns:
-  disabled: False
-
 wifi:
   ssid: !secret wifi_ssid
   password: !secret wifi_password
